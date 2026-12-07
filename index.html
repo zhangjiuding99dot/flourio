@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#f5f1e8" />
+    <meta name="description" content="Flourio · 烘焙店原料、配方与生产成本的本地计算工具" />
+    <title>Flourio · 烘焙成本手账</title>
+    <link rel="stylesheet" href="./src/styles/base.css" />
+    <script type="importmap">
+      {
+        "imports": {
+          "lit": "https://cdn.jsdelivr.net/gh/lit/dist@3.3.1/core/lit-core.min.js",
+          "dexie": "https://cdn.jsdelivr.net/npm/dexie@4.4.7/dist/dexie.mjs",
+          "decimal.js": "https://cdn.jsdelivr.net/npm/decimal.js@10.6.0/decimal.mjs"
+        }
+      }
+    </script>
+    <script type="module" src="./src/main.js"></script>
+  </head>
+  <body>
+    <flourio-app>
+      <div class="startup" role="status">
+        <p class="wordmark">flourio</p>
+        <h1>正在打开烘焙手账</h1>
+        <p id="startup-message">首次打开需要联网加载页面组件。</p>
+      </div>
+    </flourio-app>
+    <noscript>请启用 JavaScript，以使用本地计算功能。</noscript>
+  </body>
+</html>
